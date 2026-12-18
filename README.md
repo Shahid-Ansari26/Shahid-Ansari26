@@ -1,21 +1,22 @@
 # 💫 Hi 👋, I'm Shahid Ansari
-**Computer Science Engineering(AI & ML) Student | Aspiring Data Analyst | Python Developer | Power BI Developer**
+**Computer Science Engineering (AI & ML) Student | Aspiring MERN Stack Developer | Full-Stack Web Developer**
 
-**I'm a passionate Computer Science student focused on building practical skills in Data Analytics, Python, SQL, Excel, and Power BI. I enjoy transforming raw data into meaningful insights, solving real-world problems, and continuously learning new technologies.**
+**I'm a passionate Computer Science student focused on building scalable full-stack web applications using MongoDB, Express.js, React.js, and Node.js. I enjoy turning ideas into clean, responsive interfaces and reliable REST APIs, solving real-world problems, and continuously learning new technologies.**
 
 Email Me 👉 ✉️ **m.shahid.ansari08@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🎓 I'm a 3rd Year Computer Science Engineering(AI & ML) student.
-- 📊 Currently learning Data Analytics, Python, SQL, Excel, and Power BI.
-- 💻 Building projects to strengthen my problem-solving and analytical skills.
-- 🤝 Open to collaborating on Python, Data Analytics, and Power BI projects.
-- 🎯 Goal: Become a skilled Data Analyst and Python Developer while gaining real-world experience through internships and freelance projects.
+- 🎓 I'm a 3rd Year Computer Science Engineering (AI & ML) student.
+- 🛠️ Currently building with MongoDB, Express.js, React.js, Node.js, JavaScript, and SQL/MySQL.
+- 💻 Developing full-stack projects to strengthen my problem-solving and system design skills.
+- 🤝 Open to collaborating on MERN Stack, React, Node.js, and REST API projects.
+- 🎯 Goal: Become a skilled Full-Stack / MERN Stack Developer while gaining real-world experience through internships and freelance projects.
 - 💬 Ask Me About:
-Python
-SQL |
-Excel |
-Power BI |
-Data Analysis |
+MongoDB
+Express.js |
+React.js |
+Node.js |
+JavaScript |
+REST APIs |
 Git & GitHub 
 - 📫 Connect With Me:
 📧 Email: m.shahid.ansari08@gmail.com
